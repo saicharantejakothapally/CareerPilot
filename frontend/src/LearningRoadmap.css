@@ -1,0 +1,156 @@
+
+.lr-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  color: #172033;
+  box-sizing: border-box;
+}
+
+.lr-heading {
+  margin-bottom: 25px;
+}
+
+.lr-heading h2 {
+  font-size: 30px;
+  margin: 12px 0 8px;
+}
+
+.lr-heading p,
+.lr-card p {
+  color: #687386;
+  line-height: 1.7;
+}
+
+.lr-kicker,
+.lr-week {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.lr-card {
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(23, 32, 51, 0.05);
+}
+
+.lr-card h3 {
+  font-size: 21px;
+  margin: 12px 0;
+}
+
+.lr-card h4 {
+  font-size: 15px;
+  margin: 24px 0 12px;
+}
+
+.lr-progress-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.lr-progress-head strong {
+  font-size: 28px;
+  color: #5b5ce2;
+}
+
+.lr-track {
+  height: 12px;
+  background: #e9ebf3;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 16px 0;
+}
+
+.lr-track > div {
+  height: 100%;
+  background: #5b5ce2;
+  transition: width 0.2s ease;
+}
+
+.lr-small {
+  font-size: 13px;
+}
+
+.lr-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.lr-grid .lr-card {
+  margin-bottom: 0;
+}
+
+.lr-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.lr-check input {
+  accent-color: #5b5ce2;
+  width: 17px;
+  height: 17px;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.lr-check input:checked + span {
+  text-decoration: line-through;
+  color: #687386;
+}
+
+.lr-resource {
+  display: block;
+  color: #4f46e5;
+  font-weight: 600;
+  margin-top: 18px;
+  text-decoration: none;
+}
+
+.lr-resource:hover {
+  text-decoration: underline;
+}
+
+.lr-reset {
+  background: #ffffff;
+  border: 1px solid #b8baf7;
+  color: #4f46e5;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .lr-page {
+    padding: 16px;
+  }
+
+  .lr-card {
+    padding: 18px;
+  }
+
+  .lr-heading h2 {
+    font-size: 26px;
+  }
+}

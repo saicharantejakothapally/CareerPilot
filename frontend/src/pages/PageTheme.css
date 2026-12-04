@@ -1,0 +1,624 @@
+/* =========================================================
+   CAREERPILOT - COMMON PAGE THEME
+========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+/* Main page */
+
+.resume-analyzer-page,
+.job-matcher-page,
+.skill-gap-page,
+.interview-page,
+.interview-prep-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 40px 60px;
+  color: #172033;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.page-header,
+.resume-header,
+.job-header,
+.skill-gap-header,
+.interview-header {
+  margin-bottom: 28px;
+}
+
+.page-header h1,
+.resume-header h1,
+.job-header h1,
+.skill-gap-header h1,
+.interview-header h1 {
+  margin: 8px 0;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #172033;
+}
+
+.page-header p,
+.resume-header p,
+.job-header p,
+.skill-gap-header p,
+.interview-header p {
+  margin: 0;
+  color: #7a8498;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   BADGES
+========================================================= */
+
+.page-badge,
+.resume-badge,
+.job-badge,
+.skill-gap-badge,
+.interview-badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 7px 13px;
+
+  border-radius: 999px;
+
+  background: #eef2ff;
+  color: #4f46e5;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 0.07em;
+}
+
+
+/* =========================================================
+   COMMON CARDS
+========================================================= */
+
+.resume-card,
+.job-card,
+.skill-card,
+.interview-card,
+.upload-card,
+.analyze-card,
+.result-card,
+.analysis-card {
+  background: #ffffff;
+
+  border: 1px solid #e6e9ef;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 5px 20px rgba(23, 32, 51, 0.05);
+}
+
+
+/* =========================================================
+   UPLOAD / ANALYZE BOX
+========================================================= */
+
+.upload-card,
+.analyze-card {
+  padding: 26px;
+
+  margin-bottom: 22px;
+}
+
+.upload-card h2,
+.analyze-card h2 {
+  margin: 0 0 8px;
+
+  color: #172033;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.upload-card p,
+.analyze-card p {
+  margin: 0 0 20px;
+
+  color: #7a8498;
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.resume-analyzer-page input,
+.resume-analyzer-page textarea,
+.job-matcher-page input,
+.job-matcher-page textarea,
+.skill-gap-page input,
+.skill-gap-page textarea,
+.interview-prep-page input,
+.interview-prep-page textarea,
+.interview-page input,
+.interview-page textarea {
+  font-family: inherit;
+}
+
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+.resume-analyzer-page textarea,
+.job-matcher-page textarea,
+.skill-gap-page textarea,
+.interview-prep-page textarea,
+.interview-page textarea {
+  width: 100%;
+
+  min-height: 150px;
+
+  padding: 15px 16px;
+
+  border: 1px solid #dfe4ec;
+
+  border-radius: 13px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  font-size: 14px;
+
+  line-height: 1.65;
+
+  outline: none;
+
+  resize: vertical;
+
+  transition: 0.2s ease;
+}
+
+.resume-analyzer-page textarea:focus,
+.job-matcher-page textarea:focus,
+.skill-gap-page textarea:focus,
+.interview-prep-page textarea:focus,
+.interview-page textarea:focus {
+  border-color: #6366f1;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.resume-analyzer-page button,
+.job-matcher-page button,
+.skill-gap-page button,
+.interview-prep-page button,
+.interview-page button {
+  font-family: inherit;
+
+  border: none;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.resume-analyzer-page button:hover:not(:disabled),
+.job-matcher-page button:hover:not(:disabled),
+.skill-gap-page button:hover:not(:disabled),
+.interview-prep-page button:hover:not(:disabled),
+.interview-page button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.resume-analyzer-page button:disabled,
+.job-matcher-page button:disabled,
+.skill-gap-page button:disabled,
+.interview-prep-page button:disabled,
+.interview-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESULTS
+========================================================= */
+
+.results,
+.analysis-results,
+.skill-gap-results,
+.evaluation-results {
+  margin-top: 32px;
+}
+
+
+/* =========================================================
+   RESULT HEADER
+========================================================= */
+
+.result-header {
+  margin-bottom: 22px;
+}
+
+.result-header h2 {
+  margin: 0 0 7px;
+
+  font-size: 27px;
+
+  font-weight: 800;
+
+  color: #172033;
+}
+
+.result-header p {
+  margin: 0;
+
+  color: #7a8498;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   SCORE CARDS
+========================================================= */
+
+.score-card {
+  padding: 25px;
+
+  background: #ffffff;
+
+  border: 1px solid #e6e9ef;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 5px 20px rgba(23, 32, 51, 0.05);
+}
+
+
+/* =========================================================
+   SKILL TAGS
+========================================================= */
+
+.skill-tag {
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 7px 12px;
+
+  margin: 4px;
+
+  border-radius: 999px;
+
+  background: #eef2ff;
+
+  border: 1px solid #dfe3ff;
+
+  color: #4f46e5;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   MATCHED SKILLS
+========================================================= */
+
+.matched-skill,
+.matched {
+  background: #ecfdf5;
+
+  border-color: #bbf7d0;
+
+  color: #15803d;
+}
+
+
+/* =========================================================
+   MISSING SKILLS
+========================================================= */
+
+.missing-skill,
+.missing {
+  background: #fef2f2;
+
+  border-color: #fecaca;
+
+  color: #b91c1c;
+}
+
+
+/* =========================================================
+   RECOMMENDATION
+========================================================= */
+
+.recommendation,
+.recommendation-card {
+  margin-top: 20px;
+
+  padding: 20px;
+
+  border: 1px solid #ddd6fe;
+
+  border-radius: 16px;
+
+  background: #f7f5ff;
+}
+
+.recommendation h3,
+.recommendation-card h3 {
+  margin: 0 0 8px;
+
+  color: #4c1d95;
+
+  font-size: 15px;
+
+  font-weight: 800;
+}
+
+.recommendation p,
+.recommendation-card p {
+  margin: 0;
+
+  color: #5b6475;
+
+  font-size: 14px;
+
+  line-height: 1.65;
+}
+
+
+/* =========================================================
+   SKILL GAP ITEMS
+========================================================= */
+
+.skill-gap-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+
+  width: 100%;
+}
+
+.skill-gap-item {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 42px minmax(0, 1fr);
+
+  gap: 16px;
+
+  align-items: start;
+
+  padding: 20px;
+
+  background: #ffffff;
+
+  border: 1px solid #e7eaf0;
+
+  border-radius: 15px;
+
+  text-align: left;
+
+  box-shadow:
+    0 3px 12px rgba(23, 32, 51, 0.03);
+}
+
+.skill-gap-number {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #eef2ff;
+
+  color: #4f46e5;
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.skill-gap-content {
+  min-width: 0;
+
+  text-align: left;
+}
+
+.skill-gap-title {
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-bottom: 8px;
+}
+
+.skill-gap-title h3 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 19px;
+
+  font-weight: 800;
+}
+
+.skill-gap-category {
+  padding: 6px 10px;
+
+  border-radius: 8px;
+
+  background: #f1f5f9;
+
+  color: #64748b;
+
+  font-size: 11px;
+
+  font-weight: 700;
+}
+
+.skill-gap-priority {
+  padding: 6px 10px;
+
+  border-radius: 8px;
+
+  background: #fef2f2;
+
+  color: #dc2626;
+
+  font-size: 11px;
+
+  font-weight: 700;
+}
+
+.skill-gap-recommendation {
+  margin: 0;
+
+  color: #687386;
+
+  font-size: 14px;
+
+  line-height: 1.65;
+}
+
+
+/* =========================================================
+   HIGH PRIORITY
+========================================================= */
+
+.high-priority {
+  background: #fef2f2;
+
+  border-color: #fecaca;
+
+  color: #dc2626;
+}
+
+
+/* =========================================================
+   MEDIUM PRIORITY
+========================================================= */
+
+.medium-priority {
+  background: #fffbeb;
+
+  border-color: #fde68a;
+
+  color: #b45309;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.error-message {
+  margin: 15px 0;
+
+  padding: 13px 15px;
+
+  border: 1px solid #fecaca;
+
+  border-radius: 10px;
+
+  background: #fef2f2;
+
+  color: #b91c1c;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.empty-result {
+  padding: 40px 20px;
+
+  text-align: center;
+
+  color: #7a8498;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+  .resume-analyzer-page,
+  .job-matcher-page,
+  .skill-gap-page,
+  .interview-page,
+  .interview-prep-page {
+    padding: 28px 24px 50px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .resume-analyzer-page,
+  .job-matcher-page,
+  .skill-gap-page,
+  .interview-page,
+  .interview-prep-page {
+    padding: 22px 16px 40px;
+  }
+
+  .page-header h1,
+  .resume-header h1,
+  .job-header h1,
+  .skill-gap-header h1,
+  .interview-header h1 {
+    font-size: 28px;
+  }
+
+  .skill-gap-item {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 11px;
+    padding: 15px;
+  }
+
+  .skill-gap-number {
+    width: 34px;
+    height: 34px;
+  }
+}
