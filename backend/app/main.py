@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI, HTTPException, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from pymongo.errors import PyMongoError
@@ -30,6 +31,10 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
+    ] + [
+        origin.strip()
+        for origin in os.getenv("FRONTEND_URL", "").split(",")
+        if origin.strip()
     ],
     allow_credentials=True,
     allow_methods=["*"],
