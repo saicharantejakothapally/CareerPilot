@@ -17,7 +17,7 @@ import "./JobMatcher.css";
 import "./PageTheme.css";
 
 const API_URL =
-  "http://127.0.0.1:8000/resume/job-match";
+  "/resume/job-match";
 
 function getSkillName(skill) {
   if (typeof skill === "string") {

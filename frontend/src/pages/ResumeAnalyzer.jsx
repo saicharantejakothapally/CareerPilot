@@ -5,7 +5,7 @@ import { useCareer } from "../context/CareerContext.jsx";
 import "./ResumeAnalyzer.css";
 import "./PageTheme.css";
 
-const API_URL = "http://127.0.0.1:8000/resume/ats-score";
+const API_URL = "/resume/ats-score";
 
 const styles = {
   page: {

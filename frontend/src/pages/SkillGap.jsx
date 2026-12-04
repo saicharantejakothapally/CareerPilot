@@ -5,7 +5,7 @@ import { useCareer } from "../context/CareerContext.jsx";
 import "./SkillGapAnalyzer.css";
 import "./PageTheme.css";
 
-const API_URL = "http://127.0.0.1:8000/resume/skill-gap";
+const API_URL = "/resume/skill-gap";
 
 const styles = {
   page: {
